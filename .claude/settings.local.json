@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -u root -p133125 -e \"USE recruitment_system; SELECT id, name, status, create_time FROM job_position;\")"
+    ]
+  }
+}
